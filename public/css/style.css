@@ -63,13 +63,11 @@ body {
     align-items: center;
     justify-content: space-between;
     width: 94%;
-    margin: 20px auto;
+    margin: 20px auto 0;
     padding: 16px 32px;
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
-    border-radius: 24px;
-    position: sticky;
-    top: 4px;
+    border-radius: 40px;
 }
 
 /* Logo */
@@ -171,6 +169,145 @@ body {
 }
 
 
+/* ==== Responsive navbar ==== */
+
+/* Tablet */
+@media (max-width:880px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .navbar-menu-toggle {
+        display: block;
+        z-index: 99;
+    }
+
+    .navbar-menu {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.7rem;
+        position: absolute;
+        top: 85px;
+        right: 0;
+        padding: 20px;
+        height: 250px;
+        width: 200px;
+        backdrop-filter: blur(50px);
+        border-radius: 24px;
+    }
+
+    .navbar-links {
+        flex-direction: column;
+        gap: 1.7rem;
+    }
+
+    .navbar-menu.active {
+        display: flex;
+    }
+}
+
+/* Mobile */
+@media(max-width:480Px) {
+    .navbar {
+        padding: 8px 20px;
+    }
+
+    .logo img {
+        height: 32px;
+        width: 32px;
+    }
+
+    .logo span {
+        font-size: 1.5rem;
+    }
+
+    .navbar-links a {
+        font-size: 1rem;
+    }
+
+    .navbar-action a {
+        padding: 10px 10px;
+    }
+}
+
+
+/* ======================        Footer        ======================*/
+
+.footer {
+    margin-top: 60px;
+    padding: 28px 5% 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Footer main */
+.footer-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.footer-logo {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.footer-tagline {
+    margin: 0;
+    color: var(--muted-text-color);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-copyright,
+.footer-motto {
+    margin: 0;
+    color: var(--muted-text-color);
+    font-size: 0.82rem;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.footer-links a {
+    color: var(--muted-text-color);
+    font-size: 0.875rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+
 /* ======================        BOOKS PAGE        ====================== */
 
 .books-page {
@@ -245,7 +382,7 @@ body {
 }
 
 .sort-form select {
-    padding: 9px 12px;
+    padding: 10px 12px;
     border: 1px solid var(--border-color);
     border-radius: 6px;
     outline: none;
@@ -491,6 +628,147 @@ body {
     background: var(--danger-color);
     border-color: var(--danger-color);
 }
+
+
+/* ==== Responsive Books/Index page ==== */
+
+/* Tablet View */
+@media (max-width:880px) {
+    .page-header h1 {
+        font-size: 2.3rem;
+    }
+
+    .search-form input {
+        width: 240px;
+    }
+
+    .search-form button {
+        padding: 10px 15px;
+    }
+
+    .sort-form select {
+        padding: 10px 8px;
+    }
+
+    .sort-form button {
+        padding: 10px 15px;
+    }
+
+    .book-card {
+        grid-template-columns: 120px minmax(0, 1fr) auto;
+    }
+
+    .book-card-cover {
+        width: 130px;
+        height: 220px;
+        align-self: center;
+        border-radius: 40px;
+    }
+
+    .book-card-cover img {
+        border-radius: 12px;
+    }
+
+    .book-card-info {
+        padding: 15px 30px;
+    }
+
+    .book-card-title h2 {
+        font-size: 1.3rem;
+    }
+
+    .book-card-meta {
+        gap: 18px;
+    }
+
+    .book-card-dates {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .book-card-actions {
+        padding: 20px 8px;
+    }
+
+    .book-card-edit-button,
+    .book-card-remove-button button {
+        padding: 7px 15px;
+    }
+}
+
+/* Mobile View */
+@media (max-width:600px) {
+
+    .books-page {
+        padding: 30px 0 40px 0;
+    }
+
+    .page-header {
+        margin-bottom: 20px;
+    }
+
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .books-controls {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .book-card {
+        grid-template-columns: 1fr;
+    }
+
+    .book-card-cover {
+        width: 100%;
+        height: 220px;
+        border-radius: 0px;
+    }
+
+    .book-card-cover a {
+        width: 170px;
+        margin: 0 auto;
+    }
+
+    .book-card-cover img{
+        border-radius: 0px;
+    }
+
+    .book-card-info {
+        padding: 18px;
+    }
+
+    .book-card-title h2 {
+        font-size: 1.35rem;
+    }
+
+    .book-card-author {
+        margin-bottom: 12px;
+    }
+
+    .book-card-meta {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .book-card-dates {
+        flex-wrap: wrap;
+        gap: 10px 20px;
+    }
+
+    .book-card-note {
+        font-size: 0.85rem;
+    }
+
+    .book-card-actions {
+        flex-direction: row;
+        justify-content: flex-end;
+        padding: 12px 18px;
+        border-top: 1px solid var(--border-color);
+    }
+}
+
 
 /* ======================        ADD NEW BOOK PAGE        ====================== */
 
@@ -948,81 +1226,6 @@ body {
 }
 
 
-/* ======================        Footer        ======================*/
-
-.footer {
-    margin-top: 60px;
-    padding: 28px 5% 20px;
-    border-top: 1px solid var(--border-color);
-}
-
-/* Footer main */
-.footer-main {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 24px;
-}
-
-.footer-brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--text-color);
-    text-decoration: none;
-    font-size: 1.15rem;
-    font-weight: 600;
-}
-
-.footer-logo {
-    width: 30px;
-    height: 30px;
-    object-fit: contain;
-}
-
-.footer-tagline {
-    margin: 0;
-    color: var(--muted-text-color);
-    font-size: 0.9rem;
-    line-height: 1.6;
-}
-
-/* Footer bottom */
-.footer-bottom {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 16px;
-    padding-top: 18px;
-    border-top: 1px solid var(--border-color);
-}
-
-.footer-copyright,
-.footer-motto {
-    margin: 0;
-    color: var(--muted-text-color);
-    font-size: 0.82rem;
-}
-
-.footer-links {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-}
-
-.footer-links a {
-    color: var(--muted-text-color);
-    font-size: 0.875rem;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.footer-links a:hover {
-    color: var(--primary-color);
-}
-
-
 /* ======================        Edit page        ====================== */
 
 .edit-page {
@@ -1169,58 +1372,3 @@ body {
 
 
 /* ======================        Navbar        ====================== */
-
-/* Tablet */
-@media (max-width:880px) {
-    .navbar-menu-toggle {
-        display: block;
-        z-index: 99;
-    }
-
-    .navbar-menu {
-        display: none;
-        flex-direction: column;
-        gap: 1.7rem;
-        position: absolute;
-        top: 85px;
-        right: 0;
-        padding: 20px;
-        height: 200px;
-        width: 200px;
-        backdrop-filter: blur(50px);
-        border-radius: 24px;
-    }
-
-    .navbar-links {
-        flex-direction: column;
-        gap: 1.7rem;
-    }
-
-    .navbar-menu.active {
-        display: flex;
-    }
-}
-
-/* Mobile */
-@media(max-width:480Px) {
-    .navbar{
-        padding: 10px 20px;
-    }
-
-    .logo img{
-        height: 32px;
-        width: 32px;
-    }
-
-    .logo span{
-        font-size: 1.5rem;
-    }
-
-    .navbar-links a{
-        font-size: 1rem;
-    }
-
-    .navbar-action a{
-        padding: 10px 10px;
-    }
-}
