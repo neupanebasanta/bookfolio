@@ -96,7 +96,7 @@ body {
     display: none;
     padding: 10px;
     cursor: pointer;
-    transition: all 0.7s ease;
+    transition: all 0.5s ease;
 }
 
 .navbar-menu-toggle:active {
@@ -132,7 +132,7 @@ body {
     color: var(--text-color);
     font-size: 1.15rem;
     font-weight: 500;
-    transition: all 0.7s ease;
+    transition: all 0.5s ease;
 }
 
 .navbar-links a:hover,
@@ -156,7 +156,7 @@ body {
     color: var(--surface-color);
     background-color: var(--primary-color);
     font-weight: 600;
-    transition: all 0.7s ease;
+    transition: all 0.5s ease;
 }
 
 .navbar-action a:hover {
@@ -247,6 +247,7 @@ body {
     align-items: center;
     justify-content: space-between;
     margin-bottom: 24px;
+    flex-wrap: wrap;
 }
 
 .footer-brand {
@@ -300,7 +301,7 @@ body {
     color: var(--muted-text-color);
     font-size: 0.875rem;
     text-decoration: none;
-    transition: color 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .footer-links a:hover {
@@ -362,7 +363,7 @@ body {
     font-family: var(--body-font);
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .search-form button:hover {
@@ -405,7 +406,7 @@ body {
     font-family: var(--body-font);
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .sort-form button:hover {
@@ -448,7 +449,7 @@ body {
     width: 100%;
     height: 100%;
     text-decoration: none;
-    transition: transform 0.25s ease, opacity 0.25s ease;
+    transition: all 0.5s ease;
 }
 
 .book-card-cover img {
@@ -485,7 +486,7 @@ body {
     width: fit-content;
     margin-bottom: 4px;
     text-decoration: none;
-    transition: opacity 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .book-card-title h2 {
@@ -620,7 +621,7 @@ body {
 .book-card-remove-button button {
     color: var(--danger-color);
     background: transparent;
-    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .book-card-remove-button button:hover {
@@ -633,7 +634,7 @@ body {
 /* ==== Responsive Books/Index page ==== */
 
 /* Tablet View */
-@media (max-width:880px) {
+@media (max-width:900px) {
     .page-header h1 {
         font-size: 2.3rem;
     }
@@ -716,6 +717,23 @@ body {
         gap: 15px;
     }
 
+    .search-form input {
+        width: 240px;
+        padding: 8px 18px;
+    }
+
+    .search-form button {
+        padding: 8px 15px;
+    }
+
+    .sort-form select {
+        padding: 8px 8px;
+    }
+
+    .sort-form button {
+        padding: 8px 15px;
+    }
+
     .book-card {
         grid-template-columns: 1fr;
     }
@@ -731,7 +749,7 @@ body {
         margin: 0 auto;
     }
 
-    .book-card-cover img{
+    .book-card-cover img {
         border-radius: 0px;
     }
 
@@ -819,7 +837,7 @@ body {
     color: var(--text-color);
     font-family: var(--body-font);
     font-size: 0.95rem;
-    transition: border-color 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .add-book-form-group input:focus,
@@ -864,7 +882,7 @@ body {
     font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, color 0.2sec ease;
+    transition: all 0.5s ease;
 }
 
 .add-book-form-reset-button i {
@@ -895,7 +913,7 @@ body {
     font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .add-book-form-submit-button i {
@@ -1050,7 +1068,7 @@ body {
 .book-details-edit-button {
     color: var(--text-color);
     background: transparent;
-    transition: background 0.2s ease, border-color 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .book-details-edit-button:hover {
@@ -1061,7 +1079,7 @@ body {
 .book-details-remove-button button {
     color: var(--danger-color);
     background: transparent;
-    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    transition: all 0.5s ease;
 
 }
 
@@ -1275,7 +1293,7 @@ body {
     color: var(--text-color);
     font-family: var(--body-font);
     font-size: 0.95rem;
-    transition: border-color 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .edit-form-group input:focus,
@@ -1320,7 +1338,7 @@ body {
     font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, color 0.2sec ease;
+    transition: all 0.5s ease;
 }
 
 .edit-form-reset-button i {
@@ -1351,7 +1369,7 @@ body {
     font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .edit-form-submit-button i {
@@ -1366,9 +1384,3 @@ body {
     transform: translateY(1px);
     opacity: 0.7;
 }
-
-
-/* ======================        Responsive design        ====================== */
-
-
-/* ======================        Navbar        ====================== */
