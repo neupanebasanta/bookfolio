@@ -5,7 +5,7 @@
     --body-font: "Inter", sans-serif;
 
     --background-color: #0b0914;
-    --surface-color: #151226;
+    --surface-color: #151226cc;
     --surface-hover-color: #221c3b;
 
     --primary-color: #ff70a6;
@@ -67,7 +67,10 @@ body {
     padding: 16px 32px;
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
-    border-radius: 40px;
+    border-radius: 40px;    
+    position: sticky;
+    top: 12px;
+    z-index: 99;
 }
 
 /* Logo */
@@ -174,10 +177,6 @@ body {
 /* Tablet */
 @media (max-width:880px) {
 
-    .navbar {
-        position: relative;
-    }
-
     .navbar-menu-toggle {
         display: block;
         z-index: 99;
@@ -194,7 +193,8 @@ body {
         padding: 20px;
         height: 250px;
         width: 200px;
-        backdrop-filter: blur(50px);
+        backdrop-filter: blur(12px);
+        /* background-color: var(--surface-color); */
         border-radius: 24px;
     }
 
@@ -1243,6 +1243,144 @@ body {
     font-style: italic;
 }
 
+/* ==== Responsive Books/Index page ==== */
+
+/* Tablet View*/
+@media (max-width: 900px) {
+
+    .book-details-page {
+        width: min(720px, 90%);
+        padding: 36px 0 48px;
+    }
+
+    .book-details-section {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .book-details-cover {
+        width: min(260px, 65%);
+        max-width: 260px;
+    }
+
+    .book-details-info {
+        padding: 32px;
+    }
+}
+
+
+/* Mobile View*/
+@media (max-width: 600px) {
+
+    .book-details-page {
+        width: 92%;
+        padding: 24px 0 40px;
+    }
+
+    .book-details-section {
+        gap: 20px;
+    }
+
+    .book-details-cover {
+        width: min(220px, 70%);
+    }
+
+    .book-details-info {
+        padding: 22px 18px;
+    }
+
+    /* Actions */
+    .book-details-actions {
+        gap: 10px;
+    }
+
+    .book-details-edit-button,
+    .book-details-remove-button button {
+        min-height: 36px;
+        padding: 8px 11px;
+        font-size: 0.8rem;
+    }
+
+    /* Book information */
+    .book-details-status {
+        margin-top: 24px;
+        margin-bottom: 12px;
+    }
+
+    .book-details-title h2 {
+        font-size: 1.4rem;
+    }
+
+    .book-details-author p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+
+    /* Dates */
+    .book-details-dates {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 24px 0 0;
+        margin-top: 28px;
+    }
+
+    .book-details-start-date,
+    .book-details-completion-date {
+        padding: 14px;
+    }
+
+    /* Notes */
+    .book-note-section {
+        margin-top: 20px;
+        padding: 22px 18px;
+    }
+
+    .book-note-heading {
+        font-size: 1.2rem;
+        gap: 9px;
+    }
+
+    .book-note-content-full-note {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+}
+
+
+/* Small mobile */
+@media (max-width: 380px) {
+
+    .book-details-page {
+        width: 94%;
+    }
+
+    .book-details-info {
+        padding: 18px 14px;
+    }
+
+    .book-details-cover {
+        width: 65%;
+    }
+
+    .book-details-actions {
+        gap: 7px;
+    }
+
+    .book-details-edit-button,
+    .book-details-remove-button button {
+        gap: 5px;
+        padding: 7px 9px;
+        font-size: 0.75rem;
+    }
+
+    .book-details-title h2 {
+        font-size: 1.25rem;
+    }
+
+    .book-note-section {
+        padding: 18px 14px;
+    }
+}
 
 /* ======================        Edit page        ====================== */
 
