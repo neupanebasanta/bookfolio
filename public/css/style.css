@@ -67,7 +67,7 @@ body {
     padding: 16px 32px;
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
-    border-radius: 40px;    
+    border-radius: 40px;
     position: sticky;
     top: 12px;
     z-index: 99;
@@ -610,7 +610,7 @@ body {
 
 .book-card-edit-button {
     background: transparent;
-    transition: background 0.2s ease, border-color 0.2s ease;
+    transition: all 0.5s ease;
 }
 
 .book-card-edit-button:hover {
@@ -983,6 +983,87 @@ body {
 
 .about-section li::marker {
     color: var(--accent-color);
+}
+/* Tablet */
+@media (max-width: 900px) {
+
+    .about-page {
+        width: min(720px, 90%);
+        padding: 36px 0 50px;
+    }
+
+    .about-section {
+        padding: 26px 0;
+    }
+
+    .about-section ul {
+        gap: 12px 24px;
+    }
+}
+
+/* ==== Responsive Books/Index page ==== */
+
+/* Mobile View */
+@media (max-width: 600px) {
+
+    .about-page {
+        width: 92%;
+        padding: 24px 0 40px;
+    }
+
+    /* Sections */
+    .about-section {
+        padding: 22px 0;
+    }
+
+    /* Headings */
+    .about-section h2 {
+        font-size: 1.35rem;
+        margin-bottom: 12px;
+    }
+
+    /* Paragraphs */
+    .about-section p {
+        font-size: 0.9rem;
+        line-height: 1.75;
+        margin-bottom: 12px;
+    }
+
+    /* Features list */
+    .about-section ul {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-left: 20px;
+    }
+
+    .about-section li {
+        font-size: 0.9rem;
+        padding-left: 3px;
+        line-height: 1.6;
+    }
+}
+
+
+/* Small mobile View*/
+@media (max-width: 380px) {
+
+    .about-page {
+        width: 94%;
+        padding-top: 20px;
+    }
+
+    .about-section {
+        padding: 18px 0;
+    }
+
+    .about-section h2 {
+        font-size: 1.2rem;
+    }
+
+    .about-section p,
+    .about-section li {
+        font-size: 0.85rem;
+    }
 }
 
 

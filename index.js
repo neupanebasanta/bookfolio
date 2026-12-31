@@ -243,7 +243,7 @@ app.post('/books/:id', async (req, res) => {
                 cover_url,
                 id
             ]);
-        res.redirect('/books');
+        res.redirect(`/books/${id}`);
 
     } catch (error) {
         console.error('Error updating book:', error);
